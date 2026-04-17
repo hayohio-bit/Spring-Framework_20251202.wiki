@@ -41,5 +41,5 @@ Member findMember(@Param("username") String username);
 
 ## 🔗 관련 링크
 - [[Home]]
-- [[Spring-Boot]]
-- [[트랜잭션과-예외처리]]
+- [[Spring‐Boot]]
+- [[트랜잭션과‐예외처리]]
