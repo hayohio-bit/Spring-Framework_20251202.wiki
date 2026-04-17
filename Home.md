@@ -11,8 +11,8 @@
 |---|------|------------|
 | 01 | [[Spring‐Framework‐개요]] | 특징, 모듈 구조, 버전 히스토리 |
 | 02 | [[IoC와‐DI‐(의존성‐주입)]] | IoC Container, DI 방식, @Autowired |
-| 03 | [[Spring-Bean과-Container]] | Bean 등록, Scope, 생명주기 |
-| 04 | [[AOP-(관점-지향-프로그래밍)]] | Aspect, Pointcut, Advice, JoinPoint |
+| 03 | [[Spring‐Bean과‐Container]] | Bean 등록, Scope, 생명주기 |
+| 04 | [[AOP‐(관점‐지향‐프로그래밍)]] | Aspect, Pointcut, Advice, JoinPoint |
 | 05 | [[Spring-MVC]] | DispatcherServlet, Controller, View |
 | 06 | [[Spring-Boot]] | 자동설정, application.yml, Starter |
 | 07 | [[Spring-Data-JPA]] | Entity, Repository, JPQL, QueryDSL |
