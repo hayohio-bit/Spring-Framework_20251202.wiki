@@ -39,5 +39,5 @@ public ResponseEntity<UserResponse> getUser(@PathVariable Long id) {
 
 ## 🔗 관련 링크
 - [[Home]]
-- [[Spring-MVC]]
-- [[Spring-Security]]
+- [[Spring‐MVC]]
+- [[Spring‐Security]]
