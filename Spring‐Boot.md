@@ -33,5 +33,5 @@ Spring Boot는 스프링 기반 애플리케이션을 복잡한 설정 없이 �
 
 ## 🔗 관련 링크
 - [[Home]]
-- [[Spring-Framework-개요]]
-- [[Spring-Data-JPA]]
+- [[Spring‐Framework‐개요]]
+- [[Spring‐Data‐JPA]]
