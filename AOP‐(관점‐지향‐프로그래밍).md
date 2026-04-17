@@ -47,5 +47,5 @@ public class LoggingAspect {
 
 ## 🔗 관련 링크
 - [[Home]]
-- [[Spring-Framework-개요]]
-- [[트랜잭션과-예외처리]]
+- [[Spring‐Framework‐개요]]
+- [[트랜잭션과‐예외처리]]
