@@ -43,5 +43,5 @@ Spring-Bean과-Container
 
 ## 🔗 관련 링크
 - [[Home]]
-- [[Spring-Framework-개요]]
-- [[IoC와-DI-(의존성-주입)]]
+- [[Spring‐Framework‐개요]]
+- [[IoC와‐DI‐(의존성‐주입)]]
