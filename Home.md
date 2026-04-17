@@ -52,8 +52,8 @@
 |-----------|------|------------|
 | `@SpringBootApplication` | 앱 시작점, 자동설정 활성화 | [[Spring‐Boot]] |
 | `@Component` / `@Service` / `@Repository` | Bean 등록 | [[Spring‐Bean과‐Container]] |
-| `@Controller` / `@RestController` | 웹 요청 처리 | [[Spring-MVC]] |
-| `@Autowired` / `@Qualifier` | 의존성 주입 | [[IoC와-DI-(의존성-주입)]] |
+| `@Controller` / `@RestController` | 웹 요청 처리 | [[Spring‐MVC]] |
+| `@Autowired` / `@Qualifier` | 의존성 주입 | [[IoC와‐DI‐(의존성‐주입)]] |
 | `@RequestMapping` / `@GetMapping` 등 | URL 매핑 | [[Spring-MVC]] |
 | `@Entity` / `@Id` / `@Column` | JPA 매핑 | [[Spring-Data-JPA]] |
 | `@Transactional` | 트랜잭션 관리 | [[트랜잭션과-예외처리]] |
