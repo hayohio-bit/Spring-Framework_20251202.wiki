@@ -36,5 +36,5 @@ Spring MVC는 Model-View-Controller 패턴을 기반으로 하는 웹 프레임�
 
 ## 🔗 관련 링크
 - [[Home]]
-- [[Spring-Framework-개요]]
-- [[RESTful-API-설계]]
+- [[Spring‐Framework‐개요]]
+- [[RESTful‐API‐설계]]
