@@ -43,5 +43,5 @@ Spring은 약 20여 개의 모듈로 구성되어 있으며, 필요한 모듈만
 
 ## 🔗 관련 링크
 - [[Home]]
-- [[IoC와-DI-(의존성-주입)]]
-- [[Spring-Bean과-Container]]
+- [[IoC와‐DI‐(의존성‐주입)]]
+- [[Spring‐Bean과‐Container]]
