@@ -54,12 +54,12 @@
 | `@Component` / `@Service` / `@Repository` | Bean 등록 | [[Spring‐Bean과‐Container]] |
 | `@Controller` / `@RestController` | 웹 요청 처리 | [[Spring‐MVC]] |
 | `@Autowired` / `@Qualifier` | 의존성 주입 | [[IoC와‐DI‐(의존성‐주입)]] |
-| `@RequestMapping` / `@GetMapping` 등 | URL 매핑 | [[Spring-MVC]] |
-| `@Entity` / `@Id` / `@Column` | JPA 매핑 | [[Spring-Data-JPA]] |
-| `@Transactional` | 트랜잭션 관리 | [[트랜잭션과-예외처리]] |
-| `@Aspect` / `@Around` | AOP 설정 | [[AOP-(관점-지향-프로그래밍)]] |
-| `@Configuration` / `@Bean` | Java Config | [[Spring-Bean과-Container]] |
-| `@Value` / `@ConfigurationProperties` | 설정값 주입 | [[Spring-Boot]] |
+| `@RequestMapping` / `@GetMapping` 등 | URL 매핑 | [[Spring‐MVC]] |
+| `@Entity` / `@Id` / `@Column` | JPA 매핑 | [[Spring‐Data‐JPA]] |
+| `@Transactional` | 트랜잭션 관리 | [[트랜잭션과‐예외처리]] |
+| `@Aspect` / `@Around` | AOP 설정 | [[AOP‐(관점‐지향‐프로그래밍)]] |
+| `@Configuration` / `@Bean` | Java Config | [[Spring‐Bean과‐Container]] |
+| `@Value` / `@ConfigurationProperties` | 설정값 주입 | [[Spring‐Boot]] |
 
 ---
 
