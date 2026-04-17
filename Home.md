@@ -13,12 +13,12 @@
 | 02 | [[IoC와‐DI‐(의존성‐주입)]] | IoC Container, DI 방식, @Autowired |
 | 03 | [[Spring‐Bean과‐Container]] | Bean 등록, Scope, 생명주기 |
 | 04 | [[AOP‐(관점‐지향‐프로그래밍)]] | Aspect, Pointcut, Advice, JoinPoint |
-| 05 | [[Spring-MVC]] | DispatcherServlet, Controller, View |
-| 06 | [[Spring-Boot]] | 자동설정, application.yml, Starter |
-| 07 | [[Spring-Data-JPA]] | Entity, Repository, JPQL, QueryDSL |
-| 08 | [[Spring-Security]] | 인증, 인가, JWT, FilterChain |
-| 09 | [[RESTful-API-설계]] | REST 원칙, @RestController, ResponseEntity |
-| 10 | [[트랜잭션과-예외처리]] | @Transactional, 전파속성, 롤백 |
+| 05 | [[Spring‐MVC]] | DispatcherServlet, Controller, View |
+| 06 | [[Spring‐Boot]] | 자동설정, application.yml, Starter |
+| 07 | [[Spring‐Data‐JPA]] | Entity, Repository, JPQL, QueryDSL |
+| 08 | [[Spring‐Security]] | 인증, 인가, JWT, FilterChain |
+| 09 | [[RESTful‐API‐설계]] | REST 원칙, @RestController, ResponseEntity |
+| 10 | [[트랜잭션과‐예외처리]] | @Transactional, 전파속성, 롤백 |
 
 ---
 
@@ -50,8 +50,8 @@
 
 | 어노테이션 | 용도 | 관련 페이지 |
 |-----------|------|------------|
-| `@SpringBootApplication` | 앱 시작점, 자동설정 활성화 | [[Spring-Boot]] |
-| `@Component` / `@Service` / `@Repository` | Bean 등록 | [[Spring-Bean과-Container]] |
+| `@SpringBootApplication` | 앱 시작점, 자동설정 활성화 | [[Spring‐Boot]] |
+| `@Component` / `@Service` / `@Repository` | Bean 등록 | [[Spring‐Bean과‐Container]] |
 | `@Controller` / `@RestController` | 웹 요청 처리 | [[Spring-MVC]] |
 | `@Autowired` / `@Qualifier` | 의존성 주입 | [[IoC와-DI-(의존성-주입)]] |
 | `@RequestMapping` / `@GetMapping` 등 | URL 매핑 | [[Spring-MVC]] |
