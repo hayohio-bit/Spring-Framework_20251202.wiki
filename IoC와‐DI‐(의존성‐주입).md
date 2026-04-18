@@ -38,5 +38,5 @@ IoC의 구현 방법 중 하나로, 객체가 필요로 하는 의존 객체를 
 
 ## 🔗 관련 링크
 - [[Home]]
-- [[Spring-Framework-개요]]
-- [[Spring-Bean과-Container]]
+- [[Spring‐Framework‐개요]]
+- [[Spring‐Bean과‐Container]]
